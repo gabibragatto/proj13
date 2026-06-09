@@ -1,5 +1,4 @@
 # Exercícios de Vetores em JavaScript
-
 ---
 
 # Sobre
