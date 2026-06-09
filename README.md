@@ -61,13 +61,6 @@ Ao final são exibidos:
 
 ---
 
-# Tecnologias
-
-- JavaScript
-- Next.js
-
----
-
 # Autor
 
 Desenvolvido por Maria Gabriela Blanc Bragatto - I1HSC
